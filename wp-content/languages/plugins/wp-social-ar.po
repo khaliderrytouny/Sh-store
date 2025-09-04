@@ -1,0 +1,415 @@
+# Translation of Plugins - Wp Social Login and Register Social Counter - Stable (latest release) in Arabic
+# This file is distributed under the same license as the Plugins - Wp Social Login and Register Social Counter - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2021-10-21 09:56:54+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) ? 4 : 5))));\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: ar\n"
+"Project-Id-Version: Plugins - Wp Social Login and Register Social Counter - Stable (latest release)\n"
+
+#: inc/elementor/widgets/share.php:79
+msgid "Select Style"
+msgstr "اختر مظهر"
+
+#: inc/elementor/widgets/share.php:99
+msgid "Custom Class"
+msgstr "كلاس مخصص"
+
+#: inc/elementor/widgets/share.php:69
+msgid "Select Providers"
+msgstr "حدد وسيلة التواصل"
+
+#: inc/elementor/widgets/share.php:22
+msgid "Share Button"
+msgstr "زر المشاركة"
+
+#: inc/share-widget.php:81
+msgid "Share Title:"
+msgstr "عنوان المشاركة :"
+
+#: inc/share-widget.php:75
+msgid "SOCIAL SHARE"
+msgstr "شارك عبر وسائل التواصل الاجتماعي"
+
+#: inc/share-widget.php:32
+msgid "Wp Social Share System for Facebook, Twitter, Linkedin, Pinterest & 13+ providers."
+msgstr "اضافة مشاركة التواصل الاجتماعي في وردبريس تشمل فيسبوك , تويتر , لينكد ان , و 14 موقع اخر"
+
+#: inc/share-widget.php:30
+msgid "WSLU Social Share"
+msgstr "ودجت مشاركة التواصل الاجتماعي"
+
+#: inc/counter-widget.php:159 inc/share-widget.php:158
+msgid "Custom Class :"
+msgstr "كلاس مخصص"
+
+#: inc/counter-widget.php:112 inc/share-widget.php:97
+msgid "Style :"
+msgstr "نمط"
+
+#: inc/counter-widget.php:96
+msgid "Providers :"
+msgstr "المواقع :"
+
+#: inc/counter-widget.php:90
+msgid "Counter Title :"
+msgstr "عنوان العداد :"
+
+#: inc/counter-widget.php:82
+msgid "Follow us"
+msgstr "تابعونا"
+
+#: inc/login-widget.php:79
+msgid "Custom Class:"
+msgstr "كلاس مخصص"
+
+#: inc/login-widget.php:76
+msgid "Will show only counter block without title."
+msgstr "سيتم عرض قالب العداد بدون عنوان"
+
+#: inc/login-widget.php:70
+msgid "Title:"
+msgstr "عنوان :"
+
+#: inc/login-widget.php:25
+msgid "Wp Social Login System for Facebook, Twitter, Linkedin, Dribble, Pinterest, Wordpress, Instagram, GitHub, Vkontakte and Reddit login from WordPress site."
+msgstr "اضافة تسجيل دخول من مواقع التواصل الاجتماعي في وردبريس تشمل فيسبوك , تويتر , لينكد ان , و 14 موقع اخر"
+
+#: app/providers.php:402 app/providers.php:417 inc/counter.php:350
+#: inc/counter.php:352
+msgid "Subscribers"
+msgstr "مشتركون"
+
+#: app/providers.php:351 app/providers.php:365 app/providers.php:377
+#: app/providers.php:390 inc/counter.php:333 inc/counter.php:338
+#: inc/counter.php:342 inc/counter.php:346
+msgid "Followers"
+msgstr "متابعون"
+
+#: app/providers.php:343 inc/counter.php:329
+msgid "Fans"
+msgstr "معجبون"
+
+#: template/login/login-btn-html.php:88
+msgid "Logout"
+msgstr "تسجيل خروج"
+
+#: template/admin/tab-menu.php:17
+msgid "Global Settings"
+msgstr "إعدادات عامة"
+
+#: template/admin/tab-menu.php:10
+msgid "WP Social Login Settings"
+msgstr "اعدادات دخول السوشيال"
+
+#: template/admin/providers-setting.php:227
+msgid "Simple Link"
+msgstr "رابط بسيط"
+
+#: template/admin/providers-setting.php:206
+msgid "Shortcode"
+msgstr "الكود المختصر"
+
+#: template/admin/providers-setting.php:188
+msgid "Logout Label Text "
+msgstr "نص تسجيل الخروج"
+
+#: template/admin/providers-setting.php:175
+msgid "Login Label Text "
+msgstr "نص تسجيل الدخول"
+
+#: inc/counter-widget.php:32
+msgid "WSLU Social Counter"
+msgstr "ودجت عداد معجبين السوشيال"
+
+#: inc/counter-widget.php:29
+msgid "Wp Social Login System for Facebook, Twitter, Linkedin, Dribble, Pinterest, Post, Comments counter."
+msgstr "اضافة تسجيل دخول السوشيال في وردبريس تشمل فيسبوك , تويتر , لينكد ان , وعداد التعليقات والمقالات"
+
+#: inc/login-widget.php:74
+msgid "Show the Social Box only :"
+msgstr "عرض صندوق السوشيال فقط"
+
+#: inc/admin-settings.php:337 inc/elementor/elements.php:47
+#: inc/login-widget.php:63
+msgid "Social Login"
+msgstr "تسجيل دخول السوشيال"
+
+#: template/admin/providers-setting.php:127
+msgid "Click on \"Save Changes\""
+msgstr "اضغط علي حفظ التغيرات"
+
+#: template/admin/providers-setting.php:107
+msgid "Create "
+msgstr "انشئ"
+
+#: template/admin/providers-setting.php:103
+msgid "Getting Started "
+msgstr "البداية"
+
+#: template/admin/providers-setting.php:88
+msgid "Usage"
+msgstr "الاستخدام"
+
+#: template/admin/providers-setting.php:87
+msgid "Buttons"
+msgstr "الأزرار"
+
+#: template/admin/share/tab-menu.php:16
+msgid "Share Settings"
+msgstr "إعدادات أزار المشاركة"
+
+#: template/admin/share/tab-menu.php:10
+msgid "WP Social Share Settings"
+msgstr "اعدادات اضافة مشاركة السوشيال"
+
+#: template/admin/share/share-setting.php:111
+msgid "Hide Share Count"
+msgstr "اخفاء عداد المشاركة"
+
+#: template/admin/share/share-setting.php:83
+msgid "Hide Text"
+msgstr "اخفاء النص"
+
+#: template/admin/share/style-setting.php:270
+msgid "Before Content "
+msgstr "قبل المحتوى"
+
+#: template/admin/share/style-setting.php:257
+msgid "After Content "
+msgstr "بعد المحتوى"
+
+#: template/admin/share/style-setting.php:105
+#: template/admin/share/style-setting.php:245
+msgid "Disable "
+msgstr "تعطيل"
+
+#: template/admin/share/style-setting.php:152
+msgid "Bottom Inline "
+msgstr "بالاسفل بشكل متجاور"
+
+#: template/admin/share/style-setting.php:140
+msgid "Top Inline "
+msgstr "بالاعلي بشكل متجاور"
+
+#: template/admin/share/style-setting.php:128
+msgid "Right Floating "
+msgstr "عائم علي اليمين"
+
+#: template/admin/share/style-setting.php:116
+msgid "Left Floating "
+msgstr "عائم علي اليسار"
+
+#: template/admin/counter/tab-menu.php:30 template/admin/share/tab-menu.php:18
+#: template/admin/tab-menu.php:23
+msgid "Style Settings"
+msgstr "اعدادات النمط"
+
+#: inc/elementor/widgets/share.php:63 inc/elementor/widgets/share.php:110
+#: template/admin/counter/tab-menu.php:25 template/admin/share/tab-menu.php:17
+#: template/admin/tab-menu.php:20
+msgid "Providers"
+msgstr "المواقع"
+
+#: template/admin/counter/tab-menu.php:20
+msgid "Counter Settings"
+msgstr "اعدادات العداد"
+
+#: template/admin/counter/tab-menu.php:12
+msgid "WP Social Counter Settings"
+msgstr "اعدادات عداد السوشيال"
+
+#: template/admin/counter/counter-setting.php:23
+msgid "Cache (hours)"
+msgstr "الكاش ( ساعة )"
+
+#: template/admin/share/share-setting.php:97
+msgid "Hide Label"
+msgstr "اخفاء التسمية"
+
+#: template/admin/share/share-setting.php:69
+msgid "Hide Icon"
+msgstr "اخفاء الايقونة"
+
+#: template/admin/counter/style-setting.php:19
+#: template/admin/share/style-setting.php:20
+#: template/admin/style-setting.php:17
+msgid "Styles data have been updated."
+msgstr "تم تحديث بيانات النمط"
+
+#: template/admin/counter/providers-counter.php:550
+msgid "Generate Key"
+msgstr "إنشاء رمز"
+
+#: template/admin/counter/providers-counter.php:525
+#: template/admin/counter/providers-counter.php:534
+#: template/admin/counter/providers-counter.php:543
+msgid "Add the following URL to the \"Valid OAuth redirect URIs\" field:"
+msgstr "قم باضافة الرابط التالي الي مربع \"Valid OAuth redirect URIs\""
+
+#: template/admin/counter/providers-counter.php:523
+#: template/admin/counter/providers-counter.php:532
+#: template/admin/counter/providers-counter.php:541
+msgid "App Settings "
+msgstr "إعدادات التطبيق"
+
+#: template/admin/counter/providers-counter.php:522
+#: template/admin/counter/providers-counter.php:531
+#: template/admin/counter/providers-counter.php:540
+msgid "Go to APP Settings and Set Callback URL"
+msgstr "اذهب الي اعدادات التطبيق وضع رابط الاستدعاء"
+
+#: template/admin/counter/providers-counter.php:386
+#: template/admin/share/share-providers.php:143
+msgid "Label Name"
+msgstr "اسم التسمية"
+
+#: template/admin/counter/providers-counter.php:360
+msgid "Default "
+msgstr "افتراضي"
+
+#: template/admin/counter/providers-counter.php:213
+msgid "Get Access Token"
+msgstr "الحصول على رمز الوصول"
+
+#: template/admin/counter/providers-counter.php:92
+#: template/admin/providers-setting.php:55
+#: template/admin/providers-setting.php:85
+#: template/admin/share/share-providers.php:68
+msgid "Getting Started"
+msgstr "البداية"
+
+#: inc/admin-settings.php:340 template/admin/counter/providers-counter.php:90
+#: template/admin/providers-setting.php:53
+#: template/admin/providers-setting.php:86
+#: template/admin/share/share-providers.php:68
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: template/admin/counter/providers-counter.php:21
+#: template/admin/providers-setting.php:14
+#: template/admin/share/share-providers.php:14
+msgid "Providers data have been updated."
+msgstr "تم تحديث بيانات المواقع"
+
+#: template/admin/counter/counter-setting.php:74
+#: template/admin/global-setting.php:355
+#: template/admin/share/share-setting.php:133
+#: template/admin/share/share-setting.php:154
+msgid "Shortcode "
+msgstr "الكود المختصر"
+
+#: lib/onboard/views/onboard-steps/step-06.php:5
+#: template/admin/counter/counter-setting.php:67
+#: template/admin/counter/providers-counter.php:448
+#: template/admin/counter/style-setting.php:120
+#: template/admin/global-setting.php:348
+#: template/admin/providers-setting.php:244 template/admin/settings.php:72
+#: template/admin/share/share-providers.php:165
+#: template/admin/share/share-setting.php:52
+#: template/admin/share/share-setting.php:127
+#: template/admin/share/style-setting.php:394
+#: template/admin/style-setting.php:63
+msgid "Save Changes"
+msgstr "حفظ التغييرات"
+
+#: template/admin/global-setting.php:323
+msgid "BuddyPress after register form "
+msgstr "بعد نموذج التسجيل في اضافة بدي بريس"
+
+#: template/admin/global-setting.php:313
+msgid "BuddyPress before register form "
+msgstr "قبل نموذج التسجيل في بدي بريس"
+
+#: template/admin/global-setting.php:302
+msgid "Show button to BuddyPress "
+msgstr "عرض زر في بدي بريس"
+
+#: template/admin/global-setting.php:198
+msgid "wp comment form after login"
+msgstr "نموذج تعليقات وردبريس بعد الدخول"
+
+#: template/admin/global-setting.php:193
+msgid "wp comment form top "
+msgstr "اعلي نموذج التعليقات"
+
+#: template/admin/global-setting.php:182
+msgid "Show button in wp-comment page "
+msgstr "عرض زر في صفحة التعليقات"
+
+#: template/admin/global-setting.php:85
+msgid "Show button to wp-register page "
+msgstr "عرض زر لصفحة تسجيل وردبريس"
+
+#: template/admin/global-setting.php:107
+msgid "wp register footer "
+msgstr "نهاية صفحة تسجيل وردبريس"
+
+#: template/admin/global-setting.php:102
+msgid "wp register form head "
+msgstr "اعلى صفحة تسجيل وردبريس"
+
+#: template/admin/global-setting.php:97
+msgid "wp register form middle "
+msgstr "وسط صفحة تسجيل وردبريس"
+
+#: template/admin/global-setting.php:74
+msgid "wp login message section "
+msgstr "قسم الرسالة لصفحة دخول وردبريس"
+
+#: template/admin/global-setting.php:22
+msgid "Custom login redirect "
+msgstr "تخصيص اعادة توجيه لصفحة الدخول"
+
+#. Author of the plugin
+#: wp-social.php
+msgid "Wpmet"
+msgstr "Wpmet"
+
+#. Description of the plugin
+#: wp-social.php
+msgid "Wp Social Login / Social Sharing / Social Counter System for Facebook, Google, Twitter, Linkedin, Dribble, Pinterest, Wordpress, Instagram, GitHub, Vkontakte, Reddit and more providers."
+msgstr "اضافة تسجيل الدخول بمواقع السوشيال / مشاركة لمواقع السوشيال / عدادات المعجبين والمشتركين في مواقع السوشيال - فيسبوك وجوجل وتويتر ولينكد ان وانستجرام وغيرها من المواقع"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: wp-social.php
+msgid "https://wpmet.com/"
+msgstr "https://wpmet.com/"
+
+#: template/admin/counter/counter-setting.php:10
+#: template/admin/global-setting.php:10
+#: template/admin/share/share-setting.php:10
+msgid "Global setting data have been updated."
+msgstr "تم تحديث بيانات الإعدادات العامة."
+
+#: template/admin/counter/counter-setting.php:11
+#: template/admin/counter/providers-counter.php:23
+#: template/admin/counter/style-setting.php:20
+#: template/admin/global-setting.php:11 template/admin/providers-setting.php:16
+#: template/admin/settings.php:24 template/admin/share/share-providers.php:16
+#: template/admin/share/share-setting.php:11
+#: template/admin/share/style-setting.php:21
+#: template/admin/style-setting.php:19
+msgid "Dismiss this notice."
+msgstr "إخفاء هذه الملاحظة."
+
+#: template/admin/global-setting.php:69
+msgid "wp login footer "
+msgstr "تذييل صفحة تسجيل دخول ووردبريس"
+
+#: template/admin/global-setting.php:63
+msgid "wp login form head"
+msgstr "ترويسة صفحة تسجيل دخول ووردبريس"
+
+#: template/admin/global-setting.php:58
+msgid "wp login form middle "
+msgstr "وسط صفحة تسجيل دخول ووردبريس"
+
+#: template/admin/global-setting.php:48
+msgid "Show button to wp-login page "
+msgstr "عرض زر لصفحة دخول ووردبريس"

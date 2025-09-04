@@ -1,0 +1,172 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Twenty Twenty-Three\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-23 09:44+0000\n"
+"PO-Revision-Date: 2025-08-23 09:44+0000\n"
+"Last-Translator: \n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100 >= 3 "
+"&& n%100<=10 ? 3 : n%100 >= 11 && n%100<=99 ? 4 : 5;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.0; wp-6.8.2; php-8.0.30\n"
+"X-Domain: twentytwentythree"
+
+#: patterns/call-to-action.php:2
+msgctxt "Pattern title"
+msgid "Call to action"
+msgstr ""
+
+#: patterns/call-to-action.php:2
+msgctxt "Pattern description"
+msgid "Left-aligned text with a CTA button and a separator."
+msgstr ""
+
+#: patterns/call-to-action.php:16
+msgctxt "sample content for call to action"
+msgid "Got any book recommendations?"
+msgstr ""
+
+#: patterns/call-to-action.php:25
+msgctxt "sample content for call to action button"
+msgid "Get In Touch"
+msgstr ""
+
+#: patterns/footer-default.php:2
+msgctxt "Pattern title"
+msgid "Default Footer"
+msgstr ""
+
+#: patterns/footer-default.php:2
+msgctxt "Pattern description"
+msgid "Footer with site title and powered by WordPress."
+msgstr ""
+
+#. WordPress link.
+#: patterns/footer-default.php:20
+#, php-format
+msgid "Proudly powered by %s"
+msgstr ""
+
+#. Author URI of the theme
+#: patterns/footer-default.php:21
+msgid "https://wordpress.org"
+msgstr ""
+
+#: patterns/hidden-404.php:2
+msgctxt "Pattern title"
+msgid "Hidden 404"
+msgstr ""
+
+#: patterns/hidden-404.php:13
+msgctxt "Error code for a webpage that is not found."
+msgid "404"
+msgstr ""
+
+#: patterns/hidden-404.php:19
+msgctxt "Message to convey that a webpage could not be found"
+msgid "This page could not be found."
+msgstr ""
+
+#: patterns/hidden-404.php:22 patterns/hidden-no-results.php:14
+msgctxt "label"
+msgid "Search"
+msgstr ""
+
+#: patterns/hidden-404.php:22 patterns/hidden-no-results.php:14
+msgctxt "placeholder for search field"
+msgid "Search..."
+msgstr ""
+
+#: patterns/hidden-404.php:22 patterns/hidden-no-results.php:14
+msgid "Search"
+msgstr ""
+
+#: patterns/hidden-comments.php:2
+msgctxt "Pattern title"
+msgid "Hidden Comments"
+msgstr ""
+
+#: patterns/hidden-comments.php:13
+msgctxt "Title of comments section"
+msgid "Comments"
+msgstr ""
+
+#: patterns/hidden-heading.php:2
+msgctxt "Pattern title"
+msgid "Hidden Heading for Homepage"
+msgstr ""
+
+#: patterns/hidden-heading.php:9
+msgctxt "Main heading for homepage"
+msgid "Mindblown: a blog about philosophy."
+msgstr ""
+
+#: patterns/hidden-no-results.php:2
+msgctxt "Pattern title"
+msgid "Hidden No Results Content"
+msgstr ""
+
+#: patterns/hidden-no-results.php:10
+msgctxt "Message explaining that there are no results returned from a search"
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: patterns/post-meta.php:2
+msgctxt "Pattern title"
+msgid "Post Meta"
+msgstr ""
+
+#: patterns/post-meta.php:2
+msgctxt "Pattern description"
+msgid "Post meta information with separator on the top."
+msgstr ""
+
+#: patterns/post-meta.php:29
+msgctxt "Verb to explain the publication status of a post"
+msgid "Posted"
+msgstr ""
+
+#: patterns/post-meta.php:37
+msgctxt ""
+"Preposition to show the relationship between the post and its categories"
+msgid "in"
+msgstr ""
+
+#: patterns/post-meta.php:49
+msgctxt "Preposition to show the relationship between the post and its author"
+msgid "by"
+msgstr ""
+
+#: patterns/post-meta.php:65
+msgctxt "Label for a list of post tags"
+msgid "Tags:"
+msgstr ""
+
+#. Name of the theme
+msgid "Twenty Twenty-Three"
+msgstr ""
+
+#. Description of the theme
+msgid ""
+"Twenty Twenty-Three is designed to take advantage of the new design tools "
+"introduced in WordPress 6.1. With a clean, blank base as a starting point, "
+"this default theme includes ten diverse style variations created by members "
+"of the WordPress community. Whether you want to build a complex or "
+"incredibly simple website, you can do it quickly and intuitively through the "
+"bundled styles or dive into creation and full customization yourself."
+msgstr ""
+
+#. URI of the theme
+msgid "https://wordpress.org/themes/twentytwentythree"
+msgstr ""
+
+#. Author of the theme
+msgid "the WordPress team"
+msgstr ""
